@@ -1,0 +1,60 @@
+{
+  "name": "socialmediascraper-sdk",
+  "version": "1.0.1",
+  "type": "module",
+  "description": "Official zero-dependency JavaScript/TypeScript SDK & CLI for Social Media Scraper (socialmediascraper.org) \u2014 197 live social media data APIs across 25 platforms.",
+  "license": "MIT",
+  "homepage": "https://socialmediascraper.org/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/socialmediascraper-org/socialmediascraper-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/socialmediascraper-org/socialmediascraper-js/issues"
+  },
+  "author": {
+    "name": "Social Media Scraper",
+    "email": "support@socialmediascraper.org",
+    "url": "https://socialmediascraper.org/"
+  },
+  "main": "./index.mjs",
+  "bin": {
+    "socialmediascraper": "./cli.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "default": "./index.mjs"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.mjs",
+    "index.d.ts",
+    "cli.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test ./test.mjs"
+  },
+  "keywords": [
+    "socialmediascraper",
+    "social-media-api",
+    "tiktok-api",
+    "instagram-api",
+    "youtube-transcript-api",
+    "meta-ad-library",
+    "reddit-api",
+    "twitter-api",
+    "mcp",
+    "ai-agents",
+    "sdk",
+    "cli"
+  ],
+  "dependencies": {}
+}
